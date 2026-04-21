@@ -3,7 +3,7 @@ using UnityEngine;
 public class VenusOrbit : MonoBehaviour
 {
     public Transform sun;
-    public float rotationSpeed = 10f;
+    public float rotationSpeed = 6.52f;
     public float orbitSpeed = 35f;
     // Update is called once per frame
     void Update()

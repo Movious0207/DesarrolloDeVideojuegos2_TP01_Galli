@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public class EarthOrbit : MonoBehaviour
+public class UranusOrbit : MonoBehaviour
 {
     public Transform sun;
-    public float rotationSpeed = 10f;
-    public float orbitSpeed = 29.8f;
+    public float rotationSpeed = 14794f;
+    public float orbitSpeed = 6.8f;
     // Update is called once per frame
     void Update()
     {

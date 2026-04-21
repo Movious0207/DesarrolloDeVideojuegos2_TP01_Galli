@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public class MarsOrbit : MonoBehaviour
+public class MercuryOrbit : MonoBehaviour
 {
     public Transform sun;
-    public float rotationSpeed = 10f;
-    public float orbitSpeed = 24.1f;
+    public float rotationSpeed = 10.83f;
+    public float orbitSpeed = 47.4f;
     // Update is called once per frame
     void Update()
     {
