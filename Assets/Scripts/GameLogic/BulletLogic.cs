@@ -4,23 +4,27 @@ public class BulletLogic : MonoBehaviour
 {
     public float speed = 50f;
 
-    void Start()
+    [SerializeField] private float lifeTime = 3.0f;
+
+    [SerializeField] private Rigidbody brigidbody;
+
+    private void Start()
     {
-        Destroy(gameObject,1f);
+        brigidbody = GetComponent<Rigidbody>();
+        Destroy(gameObject, lifeTime);
     }
 
     void Update()
     {
-        Vector3 nextposition = transform.forward * speed * Time.deltaTime;
-
-        transform.position += nextposition;
+        brigidbody.AddForce(transform.forward * speed, ForceMode.Impulse);
     }
 
     void OnTriggerEnter(Collider other)
     {
-
-
-        Destroy(other.gameObject);
-        Destroy(gameObject);
+        if(other.tag == "Planet")
+        {
+            Destroy(other.gameObject);
+            Destroy(gameObject);   
+        }
     }
 }

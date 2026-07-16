@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1900510863816569881}
   - component: {fileID: 7876668836747582543}
   - component: {fileID: 6349421348338978964}
+  - component: {fileID: 5696183747069860743}
   m_Layer: 0
   m_Name: Bullet
   m_TagString: Untagged
@@ -125,4 +126,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef7a2c35bf911594cbae4f25b88075b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 50
+  speed: 5
+  lifeTime: 1
+  brigidbody: {fileID: 0}
+--- !u!54 &5696183747069860743
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1506733281865559438}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

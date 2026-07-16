@@ -1,10 +1,16 @@
 using UnityEngine;
 
+using UnityEngine.SceneManagement;
+
 public class ShipLogic : MonoBehaviour
 {
 
-    public float turnSpeed = 100f;
-    public float speed = 5f;
+    [SerializeField] private float speed = 5.0f;
+
+    [SerializeField] private float rotationSpeed = 100.0f;
+    [SerializeField] private float pitchSpeed = 100.0f;
+    [SerializeField] private float rollSpeed = 100.0f;
+
     [SerializeField] private GameObject prefabBullet;
     [SerializeField] private Transform tip;
 
@@ -15,24 +21,63 @@ public class ShipLogic : MonoBehaviour
 
     void Update()
     {
-        float xrotation;
-        float yrotation;
+        float forwardInput = Input.GetAxis("Vertical"); 
+        float verticalInput = GetVerticalInput();      
 
-        if(Input.GetKey(KeyCode.W))
-        {
-            Vector3 nextPosition = transform.forward * speed * Time.deltaTime;
+        float yawInput = Input.GetAxis("Horizontal");  
+        float pitchInput = Input.GetAxis("Mouse Y");    
+        float rollInput = GetRollInput();               
 
-            transform.position += nextPosition;
-        }
+        HandleRotation(pitchInput, yawInput, rollInput);
+        HandleMovement(forwardInput, verticalInput);
 
         if(Input.GetMouseButtonDown(0))
         {
             Instantiate(prefabBullet, tip.position, tip.rotation);
         }
+    }
 
-        xrotation = Input.GetAxis("Mouse X");
-        yrotation = Input.GetAxis("Mouse Y");
+    private float GetVerticalInput()
+    {
+        if (Input.GetKey(KeyCode.Space))
+        {
+            return 1f;
+        }
+        if (Input.GetKey(KeyCode.LeftControl))
+        {
+            return -1f;
+        }
+        return 0f;
+    }
 
-        transform.Rotate(-yrotation * turnSpeed * Time.deltaTime ,xrotation * turnSpeed * Time.deltaTime,0);
+    private float GetRollInput()
+    {
+        if (Input.GetKey(KeyCode.Q))
+        {
+            return 1f;
+        }
+        if (Input.GetKey(KeyCode.E))
+        {
+            return -1f; 
+        }
+        return 0f;
+    }
+
+    private void HandleRotation(float pitchInput, float yawInput, float rollInput)
+    {
+        float pitch = -pitchInput * pitchSpeed * Time.deltaTime;
+        float yaw = yawInput * rotationSpeed * Time.deltaTime;
+        float roll = rollInput * rollSpeed * Time.deltaTime;
+
+        transform.Rotate(pitch, yaw, roll, Space.Self);
+    }
+
+    private void HandleMovement(float forwardInput, float verticalInput)
+    {
+        Vector3 forwardMovement = transform.forward * forwardInput;
+        Vector3 verticalMovement = transform.up * verticalInput;
+        Vector3 finalMovement = forwardMovement + verticalMovement;
+
+        transform.Translate(finalMovement * (speed * Time.deltaTime), Space.World);
     }
 }
