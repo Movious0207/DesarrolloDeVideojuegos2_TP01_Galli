@@ -246,8 +246,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 15
+  rotationSpeed: 17
 --- !u!54 &41192258
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -403,7 +403,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
   orbitSpeed: 10
-  rotationSpeed: 50
+  rotationSpeed: 10
 --- !u!54 &101479409
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -586,8 +586,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 5
+  rotationSpeed: 0
 --- !u!1 &407355714
 GameObject:
   m_ObjectHideFlags: 0
@@ -842,8 +842,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 30
+  rotationSpeed: 30
 --- !u!54 &804676783
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1068,6 +1068,7 @@ GameObject:
   - component: {fileID: 1103194491}
   - component: {fileID: 1103194495}
   - component: {fileID: 1103194494}
+  - component: {fileID: 1103194496}
   - component: {fileID: 1103194493}
   m_Layer: 0
   m_Name: VisualShip
@@ -1171,6 +1172,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1103194490}
   m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1103194496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103194490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8008ea820154904489d1db20150ceb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipCollider
 --- !u!1 &1149489197
 GameObject:
   m_ObjectHideFlags: 0
@@ -1325,8 +1338,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 80
+  rotationSpeed: 1
 --- !u!1 &1249958295
 GameObject:
   m_ObjectHideFlags: 0
@@ -1454,8 +1467,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 60
+  rotationSpeed: 10
 --- !u!54 &1249958301
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1637,8 +1650,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 150
+  rotationSpeed: 2
 --- !u!1 &1573286354
 GameObject:
   m_ObjectHideFlags: 0
@@ -1883,8 +1896,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 70
+  rotationSpeed: 20
 --- !u!1 &2050638663
 GameObject:
   m_ObjectHideFlags: 0
@@ -2012,8 +2025,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sun: {fileID: 299790712}
-  orbitSpeed: 10
-  rotationSpeed: 50
+  orbitSpeed: 20
+  rotationSpeed: 15
 --- !u!54 &2050638669
 Rigidbody:
   m_ObjectHideFlags: 0

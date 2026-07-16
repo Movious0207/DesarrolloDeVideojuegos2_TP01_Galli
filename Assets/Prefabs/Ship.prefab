@@ -240,6 +240,7 @@ GameObject:
   - component: {fileID: 8413376892346242783}
   - component: {fileID: 410225028622140816}
   - component: {fileID: 1321522007287427128}
+  - component: {fileID: 9074060949088394852}
   m_Layer: 0
   m_Name: VisualShip
   m_TagString: Player
@@ -370,6 +371,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &9074060949088394852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2876168024251564256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8008ea820154904489d1db20150ceb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipCollider
 --- !u!1 &4450299282599122467
 GameObject:
   m_ObjectHideFlags: 0
